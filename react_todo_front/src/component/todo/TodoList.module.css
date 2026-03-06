@@ -1,0 +1,49 @@
+.list {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item {
+  padding: 12px;
+  display: flex;
+  list-style-type: none;
+  justify-content: center;
+  align-items: center;
+  background-color: aliceblue;
+  border: 1px solid black;
+  border-radius: 8px;
+  cursor: pointer;
+  transition-duration: 0.2s;
+}
+.item:hover {
+  transform: translateY(-4px);
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.todo_content {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.badge1 {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 12px;
+  background-color: rgb(125, 233, 125);
+  color: black;
+}
+
+.badge2 {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 12px;
+  background-color: rgb(198, 111, 241);
+  color: black;
+}

@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
-@Alias("/todos")
+@Alias("todo")
 public class Todo {
 	private Integer todoNo;
 	private String todoContent;

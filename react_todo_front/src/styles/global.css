@@ -1,0 +1,11 @@
+* {
+  /*공통적인 css*/
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  color: black;
+}
+
+body {
+  background-color: aliceblue;
+}

@@ -1,0 +1,28 @@
+.header {
+  background-color: aqua;
+  padding: 40px;
+}
+
+.header > div {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 100px;
+  align-items: center;
+}
+.site_logo > a {
+  text-decoration: none;
+  color: aliceblue;
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.nav > a {
+  text-decoration: none;
+  color: aliceblue;
+  font-size: 18px;
+}
+
+.nav > a:hover {
+  font-weight: 400;
+}
